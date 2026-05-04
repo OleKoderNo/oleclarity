@@ -1,0 +1,57 @@
+/* 
+  Noroff Reader
+  Improves readability on Noroff Moodle book lesson pages.
+*/
+
+/* Main lesson content */
+#page-mod-book-view #mod_book-chapter.book_content {
+	max-width: 72ch;
+	margin-inline: auto;
+	font-size: 1rem;
+	line-height: 1.65;
+}
+
+/* Paragraph rhythm */
+#page-mod-book-view #mod_book-chapter.book_content p {
+	margin-block: 0 0.75rem;
+}
+
+/* Headings */
+#page-mod-book-view #mod_book-chapter.book_content h3 {
+	margin-block: 0 0.4rem;
+	font-size: 1.45rem;
+	line-height: 1.25;
+}
+
+#page-mod-book-view #mod_book-chapter.book_content h4 {
+	margin-block: 0 1.25rem;
+	font-size: 1.15rem;
+	line-height: 1.35;
+}
+
+/* Lists */
+#page-mod-book-view #mod_book-chapter.book_content ul,
+#page-mod-book-view #mod_book-chapter.book_content ol {
+	margin-block: 0.5rem 1rem;
+	padding-left: 1.5rem;
+}
+
+#page-mod-book-view #mod_book-chapter.book_content li {
+	margin-block: 0 0.35rem;
+	line-height: 1.6;
+}
+
+/* Code blocks */
+#page-mod-book-view #mod_book-chapter.book_content pre {
+	margin-block: 1.25rem;
+	padding: 1rem;
+	line-height: 1.5;
+	overflow-x: auto;
+}
+
+/* Inline code */
+#page-mod-book-view #mod_book-chapter.book_content :not(pre) > code {
+	padding: 0.1rem 0.3rem;
+	border-radius: 0.25rem;
+	font-size: 0.9em;
+}
