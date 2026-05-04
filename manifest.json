@@ -1,0 +1,13 @@
+{
+	"manifest_version": 3,
+	"name": "OleClarity",
+	"version": "1.0.0",
+	"description": "Improves readability on Noroff Moodle book pages.",
+	"content_scripts": [
+		{
+			"matches": ["https://learning.noroff.no/mod/book/*"],
+			"css": ["styles.css"],
+			"js": ["content.js"]
+		}
+	]
+}
